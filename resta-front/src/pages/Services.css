@@ -1,0 +1,32 @@
+.services-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #fff3e0;
+  border-radius: 10px;
+}
+
+.services-container h2 {
+  text-align: center;
+  color: orange;
+  margin-bottom: 15px;
+}
+
+.service-card {
+  background: white;
+  border-left: 5px solid orange;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+  transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+  transform: scale(1.02);
+  background: #fff8f0;
+}
+
+.service-card h3 {
+  color: darkorange;
+  margin-bottom: 8px;
+}

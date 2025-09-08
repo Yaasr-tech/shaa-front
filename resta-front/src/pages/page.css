@@ -1,0 +1,84 @@
+.page-container {
+  background: #fff3e0;
+  padding: 30px;
+  border-radius: 15px;
+  min-height: 80vh;
+  font-family: Arial, sans-serif;
+}
+
+.page-container h2 {
+  color: orange;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+table th, table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+table th {
+  background: orange;
+  color: white;
+}
+
+table tr:hover {
+  background: #ffe0b2;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.settings-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.settings-form button {
+  padding: 12px;
+  background: orange;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.settings-form button:hover {
+  background: darkorange;
+}
+
+.home-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.home-card {
+  flex: 1;
+  min-width: 250px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.home-card:hover {
+  transform: translateY(-5px);
+}
